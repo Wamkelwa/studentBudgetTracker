@@ -1,0 +1,62 @@
+[
+    {
+        "description": "food",
+        "category": "Food",
+        "amount": 150.0,
+        "date": "2026-12-18"
+    },
+    {
+        "description": "transport",
+        "category": "Transport",
+        "amount": 233.0,
+        "date": "2026-12-18"
+    },
+    {
+        "description": "groceries",
+        "category": "Food",
+        "amount": 200.0,
+        "date": "2026-12-18"
+    },
+    {
+        "description": "trans",
+        "category": "Transport",
+        "amount": 50.0,
+        "date": "2026-12-18"
+    },
+    {
+        "description": "f",
+        "category": "Food",
+        "amount": 200.0,
+        "date": "2026-12-18"
+    },
+    {
+        "description": "f",
+        "category": "Transport",
+        "amount": 50.0,
+        "date": "2026-12-18"
+    },
+    {
+        "description": "s",
+        "category": "Food",
+        "amount": 150.0,
+        "date": "2026-12-18"
+    },
+    {
+        "description": "h",
+        "category": "Transport",
+        "amount": 50.0,
+        "date": "2026-12-18"
+    },
+    {
+        "description": "fg",
+        "category": "Transport",
+        "amount": 3456.0,
+        "date": "2026-12-18"
+    },
+    {
+        "description": "rd",
+        "category": "Accommodation",
+        "amount": 456.0,
+        "date": "2026-12-18"
+    }
+]
